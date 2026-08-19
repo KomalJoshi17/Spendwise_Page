@@ -12,7 +12,7 @@ The design intentionally avoids fabricated testimonials, fake customer numbers, 
 ## Live Demo
 
 Live Website:
-ADD_YOUR_VERCEL_URL_HERE
+https://spendwise-page.vercel.app/
 
 GitHub Repository:
 https://github.com/KomalJoshi17/Spendwise_Page
@@ -617,7 +617,7 @@ SpendWise
 ## Submission
 
 Live Website:
-ADD_YOUR_VERCEL_URL_HERE
+https://spendwise-page.vercel.app/
 
 GitHub Repository:
 https://github.com/KomalJoshi17/Spendwise_Page 
